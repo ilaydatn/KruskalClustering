@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KruskalClustering.App/KruskalClustering.App.csproj" />
+  <Project Path="KruskalClustering.Core/KruskalClustering.Core.csproj" />
+</Solution>
